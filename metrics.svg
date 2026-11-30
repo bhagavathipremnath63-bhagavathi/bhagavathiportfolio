@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Key project numbers">
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0s" fill="freeze"/>
+      <rect x="1" y="1" width="274" height="168" rx="16" fill="#0f172a" stroke="#0ea5e9" stroke-width="2"/>
+      <text x="138" y="70" font-size="46" font-weight="700" fill="#38bdf8">438K+</text>
+      <text x="138" y="102" font-size="15" fill="#e2e8f0">loan applications analyzed</text>
+      <text x="138" y="130" font-size="13" fill="#94a3b8">SQL · FRD · RTM · UAT</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.3s" fill="freeze"/>
+      <rect x="309" y="1" width="274" height="168" rx="16" fill="#0f172a" stroke="#06b6d4" stroke-width="2"/>
+      <text x="446" y="70" font-size="46" font-weight="700" fill="#22d3ee">110K+</text>
+      <text x="446" y="102" font-size="15" fill="#e2e8f0">outpatient records analyzed</text>
+      <text x="446" y="130" font-size="13" fill="#94a3b8">SQL · Mixpanel · Power BI</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.6s" fill="freeze"/>
+      <rect x="617" y="1" width="274" height="168" rx="16" fill="#0f172a" stroke="#14b8a6" stroke-width="2"/>
+      <text x="754" y="70" font-size="46" font-weight="700" fill="#2dd4bf">65K+</text>
+      <text x="754" y="102" font-size="15" fill="#e2e8f0">orders · $11.89M+ gross revenue</text>
+      <text x="754" y="130" font-size="13" fill="#94a3b8">SQL · Power BI · Excel</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.9s" fill="freeze"/>
+      <rect x="925" y="1" width="274" height="168" rx="16" fill="#0f172a" stroke="#6366f1" stroke-width="2"/>
+      <text x="1062" y="70" font-size="46" font-weight="700" fill="#818cf8">54.35%</text>
+      <text x="1062" y="102" font-size="15" fill="#e2e8f0">churn found · $3M at risk</text>
+      <text x="1062" y="130" font-size="13" fill="#94a3b8">Main cause: payment delays (43.8%)</text>
+    </g>
+  </g>
+</svg>
