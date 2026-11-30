@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Bhagavathieswari P, Business and Data Analyst">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="#0b1220"/>
+    <circle cx="180" cy="80" r="110" fill="#0ea5e9" opacity="0.35" filter="url(#blur)">
+      <animate attributeName="cx" values="180;320;180" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="230" r="120" fill="#6366f1" opacity="0.38" filter="url(#blur)">
+      <animate attributeName="cx" values="1030;880;1030" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="0" y="292" width="1200" height="8" fill="url(#g)"/>
+    <text x="600" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#g)">Bhagavathieswari P</text>
+    <text x="600" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#e2e8f0">Business Analyst  |  Data Analyst</text>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#7dd3fc" text-anchor="middle">
+      <text x="600" y="212">I turn unclear requirements into clear decisions
+        <animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.3333;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="212">SQL + Power BI + Mixpanel + Zapier, working together
+        <animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.3333;0.6667;1" dur="9s" repeatCount="indefinite"/>
+      </text>
+      <text x="600" y="212">Between business leads and technical teams
+        <animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;0.6667" dur="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle">
+      <rect x="430" y="240" width="340" height="32" rx="16" fill="#052e16" stroke="#22c55e"/>
+      <circle cx="455" cy="256" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="612" y="261" fill="#86efac">Open to work  |  Chennai, India</text>
+    </g>
+  </g>
+</svg>
